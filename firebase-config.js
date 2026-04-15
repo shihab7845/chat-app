@@ -1,23 +1,20 @@
 // Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-
-import { getAuth, GoogleAuthProvider } from "firebase/auth";
-
-import { getFirestore } from "firebase/firestore";
-
 // TODO: Add SDKs for Firebase products that you want to use
 // https://firebase.google.com/docs/web/setup#available-libraries
 
+// ✅ ADD THESE IMPORTS
+import { getAuth, GoogleAuthProvider } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+
 // Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyDtd14ksd42gd-jd-0_2ojDNDPyMp_ynhw",
-  authDomain: "room-chat-ffcd2.firebaseapp.com",
-  projectId: "room-chat-ffcd2",
-  storageBucket: "room-chat-ffcd2.firebasestorage.app",
-  messagingSenderId: "429236530894",
-  appId: "1:429236530894:web:b1907698f21f229ff52a9f",
-  measurementId: "G-L8DS6FRNRK",
+  apiKey: "AIzaSyBM-J7s0jqkO0kl3e3qbt1MPWTMIq0nVK4",
+  authDomain: "chat-app-using-firebase-ed17e.firebaseapp.com",
+  projectId: "chat-app-using-firebase-ed17e",
+  storageBucket: "chat-app-using-firebase-ed17e.firebasestorage.app",
+  messagingSenderId: "910316902968",
+  appId: "1:910316902968:web:08af34c6f526cec77d24cd",
 };
 
 // Initialize Firebase
